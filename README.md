@@ -94,7 +94,7 @@ CGPA: **9.57**
 ## 📫 Connect With Me
 
 - LinkedIn: [ www.linkedin.com/in/nandini-mali-082151433]
-- Portfolio: [https://fancy-panda-f07c17.netlify.app/]
+- Portfolio: [https://resplendent-gingersnap-b5fb1c.netlify.app/]
 - GitHub: [https://github.com/Nandinimali05]
 
 ---
